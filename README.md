@@ -57,6 +57,7 @@ For the MagicGrid MBSE methodology, see the sister list [awesome-magicgrid-mbse]
 - [mycr0ft/sysml-vim](https://github.com/mycr0ft/sysml-vim) - Vim syntax support for SysML.
 - [nomograph-ai/tree-sitter-sysml](https://github.com/nomograph-ai/tree-sitter-sysml) - Tree-sitter grammar for SysML v2.
 - [sensmetry/sysml-2ls](https://github.com/sensmetry/sysml-2ls) - Open language support library for SysML v2 used by the Syside editor.
+- [Spec42](https://github.com/elan8/spec42) - Open-source language server, VS Code extension, and CLI for editing, visualizing, and validating SysML v2 and KerML models.
 - [Syside Editor (VS Code)](https://marketplace.visualstudio.com/items?itemName=sensmetry.syside-editor) - Free VS Code and Open VSX editor extension for SysML v2 from Sensmetry.
 
 ## Modeling and Visualization
